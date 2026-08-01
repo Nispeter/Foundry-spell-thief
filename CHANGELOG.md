@@ -4,7 +4,11 @@ All notable changes to this module will be documented in this file.
 
 ---
 
-## [1.4.1] — Current
+## [1.4.2] — Current
+
+- Fixed feature icons rendering oversized: SVG assets now declare explicit `width`/`height` (required by Foundry to rasterize SVGs — see foundryvtt#9052)
+
+## [1.4.1]
 
 - Changed image directory to module
 - Added images to assetse
