@@ -30,12 +30,15 @@
         "id": "dnd5e",
         "type": "system",
         "compatibility": {
-          "minimum": "5.0.0",
-          "verified": "5.2.5"
+          "minimum": "5.1.0",
+          "verified": "5.3.3"
         }
       }
     ]
   },
+  "esmodules": [
+    "scripts/spell-thief.mjs"
+  ],
   "packs": [
     {
       "name": "west-march",
@@ -48,9 +51,27 @@
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
+    },
+    {
+      "name": "spell-thief-journal",
+      "label": "Spell Thief Journal",
+      "path": "packs/spell-thief-journal",
+      "module": "spell-thief",
+      "type": "JournalEntry",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "flags": {
-    "canUpload": true
+    "canUpload": true,
+    "dnd5e": {
+      "spellLists": [
+        "Compendium.spell-thief.spell-thief-journal.JournalEntry.M5ZVVvrJlvkCrKy4.JournalEntryPage.qIr9UxiWDAOz93pD",
+        "Compendium.spell-thief.spell-thief-journal.JournalEntry.M5ZVVvrJlvkCrKy4.JournalEntryPage.4UGqn6mEMbaDW7KC"
+      ]
+    }
   }
 }

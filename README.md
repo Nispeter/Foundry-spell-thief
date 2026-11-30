@@ -29,7 +29,27 @@ A homebrew D&D 5e (2024) class for Foundry VTT. Spell Thieves do not only study 
 | Dependency | Version |
 |-----------|---------|
 | Foundry VTT | 13+ |
-| D&D 5e System | 5.0.0+ |
+| D&D 5e System | 5.1.0+ |
+
+Plutonium is **not** required. Everything works with the plain dnd5e system.
+
+---
+
+## Using the Class (dnd5e, no Plutonium)
+
+1. Enable the module in your world.
+2. Open the **West-March** item compendium and drag **Spell Thief** onto a character sheet. dnd5e's level-up flow handles everything from there:
+   - **Level 1:** proficiencies (thieves' tools included; multiclass proficiencies too), skills, starting equipment, and the Larceny Dice tracker.
+   - **Level 2:** pick a Fighting Style feat (Archery, Defense, or Two-Weapon Fighting; Fighting Style feats from other content can be dropped in).
+   - **Level 3:** drag the subclass (**Arcane Reaver**, **Hex Broker**, or **Mirror Savant**) from the same compendium.
+   - **Level 7:** Arcane Reaver and Mirror Savant choose a Focus Specialization; a Hex Broker automatically gets Arcane Absorption, having gained Status Transposition at 3rd level. Everyone gets *Detect Magic* at will.
+   - **Level 19:** pick an Epic Boon (or drop another feat).
+3. **Spells:** the **Spell Thief** spell list is registered with dnd5e, so the Compendium Browser can filter spells by it. Prepare spells from the spellbook as usual. Hex Broker's *Hex* (with its free cast each short rest) and Arcane Reaver's *Shocking Grasp* and *Chill Touch* are added automatically.
+4. Features that spend a Larceny Die (Arcane Pickpocket, Redirect Magic, Status Transposition, Hex Weaving, Antimagic Strikes, Spell Echo, Swap Fate, Plague Broker) deduct it from the **Larceny Dice** tracker when used.
+
+**Spell slots:** the Spell Thief gets its first spell slots at 2nd level, as its class table shows. The module registers a custom *Half Caster (Spell Thief)* progression for this, because dnd5e's 2024 half-caster progression would grant slots at 1st level.
+
+**Not in the free rules:** *Absorb Elements*, *Skill Empowerment*, *Green-Flame Blade*, *Booming Blade*, *Sword Burst*, and *Lightning Lure* appear on the lists as unlinked entries. Add them to the character from your own content.
 
 ---
 
@@ -80,8 +100,9 @@ If you use the **Plutonium** module, the class is also shipped as a 5etools-form
 - **Hex Broker** — Curse collector and condition manipulator
 - **Mirror Savant** — Illusion trickster, reflector of magical energy
 
-### Journal Compendium
-- Full class rules, feature descriptions, and design philosophy
+### Journal Compendium (Spell Thief Journal)
+- Class page with the full class table and features, plus a page for each discipline
+- **Spell Thief Spell List** and **Arcane Reaver Cantrips**, both registered as dnd5e spell lists
 
 ### Plutonium Homebrew
 - `spell-thief.plutonium.json` — 5etools-format homebrew for Plutonium's Level-Up flow (see [Plutonium / 5etools Level-Up](#plutonium--5etools-level-up-optional) above)

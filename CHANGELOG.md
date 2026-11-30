@@ -4,6 +4,24 @@ All notable changes to this module will be documented in this file.
 
 ---
 
+## [Unreleased]
+
+### Works without Plutonium (native dnd5e)
+- **Spell list:** new *Spell Thief Journal* compendium with the Spell Thief spell list and the Arcane Reaver cantrip list, registered with dnd5e (Compendium Browser filter). Also adds class and discipline journal pages.
+- **Spell slots:** custom *Half Caster (Spell Thief)* progression, so there are no slots at 1st level, matching the class table (requires dnd5e 5.1+).
+- **Proficiencies:** thieves' tools added; multiclass proficiencies added (light armor, simple weapons, thieves' tools).
+- **Fighting Style (2nd):** now a real Fighting Style feat choice.
+- **Epic Boon (19th):** now a real Epic Boon feat choice.
+- **Ability Score Improvements:** a feat can be chosen instead of the ability score increase again.
+- **Focus Specialization (7th):** the choice moved to the disciplines. A Hex Broker gets Status Transposition at 3rd level and Arcane Absorption at 7th. Everyone gains *Detect Magic* at will.
+- **Limited-use features now spend their uses:** Spell Interception (Arcane Sense), Arcane Absorption, Grand Theft Magic, Arcane Heist and Mirror Cascade gained activities. Plague Broker now spends its own use as well as a Larceny Die.
+- **Focus Specialization:** new *Convert Spell Slot* activity (bonus action). Expend a slot of level 1–5 to regain that many Larceny Dice, capped at your maximum.
+- **Hex Broker:** Curse Collector grants *Hex* with one free cast per short rest.
+- **Arcane Reaver:** Antimagic Strikes grants *Shocking Grasp* and *Chill Touch*; it lists the non-free cantrips to add manually.
+- **Starting equipment:** now uses 2024 items; starting gold alternative is 5d4 × 10 gp.
+- Fixed feature identifiers. Six features shared the identifier `feature`, which blocked Fighting Style feats.
+- Text fixes: Spellcasting, Focus Specialization, Curse Collector, Antimagic Strikes, Ability Score Improvement.
+
 ## [1.4.2] — Current
 
 - Fixed feature icons rendering oversized: SVG assets now declare explicit `width`/`height` (required by Foundry to rasterize SVGs — see foundryvtt#9052)
