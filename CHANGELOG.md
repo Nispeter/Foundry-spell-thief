@@ -4,7 +4,18 @@ All notable changes to this module will be documented in this file.
 
 ---
 
-## [1.5.0] — Current
+## [1.5.1] — Current
+
+### Larceny Die rolls
+- **Arcane Pickpocket:** *Attempt to Steal* now makes an Intelligence (Arcana) check (the GM sets the DC). A new *Failed Steal: Reduce Damage* activity rolls the Larceny Die without spending another.
+- **Improved Arcane Larceny:** on a failed steal, rolls the Larceny Die twice and keeps the higher.
+- **Redirect Magic:** rolls Larceny Die + Int modifier for the damage reduction.
+- **Status Transposition:** rolls the Larceny Die for the Suppress save bonus.
+- **Spell Echo:** rolls the Larceny Die (5+ succeeds).
+- **Antimagic Strikes:** Larceny Die damage now also calls for a Constitution save against your spell save DC.
+- **README:** script macro to refresh existing characters' features from the compendium.
+
+## [1.5.0]
 
 ### Works without Plutonium (native dnd5e)
 - **Spell list:** new *Spell Thief Journal* compendium with the Spell Thief spell list and the Arcane Reaver cantrip list, registered with dnd5e (Compendium Browser filter). Also adds class and discipline journal pages.
