@@ -51,6 +51,37 @@ Plutonium is **not** required. Everything works with the plain dnd5e system.
 
 **Not in the free rules:** *Absorb Elements*, *Skill Empowerment*, *Green-Flame Blade*, *Booming Blade*, *Sword Burst*, and *Lightning Lure* appear on the lists as unlinked entries. Add them to the character from your own content.
 
+### Updating existing characters after a module update
+A character's features are copies of the compendium items, so they don't change when the module updates. Run this as a **Script** macro (as GM) to refresh the features of every Spell Thief in the world from the compendium. It keeps spent uses and level-up history. New features added by later versions still require re-adding the class.
+
+```js
+const Replace = foundry.data.operators?.ForcedReplacement;
+const actors = game.actors.filter(a => a.items.some(i => i.type === "class" && i.system.identifier === "spell-thief"));
+let total = 0;
+for (const actor of actors) {
+  for (const item of actor.items) {
+    const uuid = item._stats.compendiumSource;
+    if (item.type !== "feat" || !uuid?.startsWith("Compendium.spell-thief.west-march.")) continue;
+    const src = await fromUuid(uuid);
+    if (!src) continue;
+    const s = src.toObject().system;
+    const update = {
+      name: src.name,
+      "system.identifier": s.identifier,
+      "system.type": s.type,
+      "system.description": s.description,
+      "system.uses.max": s.uses.max,
+      "system.uses.recovery": s.uses.recovery
+    };
+    if (Replace) update["system.activities"] = Replace.create(s.activities);
+    else update["system.==activities"] = s.activities;
+    await item.update(update);
+    total++;
+  }
+}
+ui.notifications.info(`Spell Thief: updated ${total} features on ${actors.length} character(s).`);
+```
+
 ---
 
 ## Plutonium / 5etools Level-Up (Optional)
