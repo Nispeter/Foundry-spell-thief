@@ -4,7 +4,7 @@ All notable changes to this module will be documented in this file.
 
 ---
 
-## [Unreleased]
+## [1.5.0] — Current
 
 ### Works without Plutonium (native dnd5e)
 - **Spell list:** new *Spell Thief Journal* compendium with the Spell Thief spell list and the Arcane Reaver cantrip list, registered with dnd5e (Compendium Browser filter). Also adds class and discipline journal pages.
@@ -22,7 +22,7 @@ All notable changes to this module will be documented in this file.
 - Fixed feature identifiers. Six features shared the identifier `feature`, which blocked Fighting Style feats.
 - Text fixes: Spellcasting, Focus Specialization, Curse Collector, Antimagic Strikes, Ability Score Improvement.
 
-## [1.4.2] — Current
+## [1.4.2]
 
 - Fixed feature icons rendering oversized: SVG assets now declare explicit `width`/`height` (required by Foundry to rasterize SVGs — see foundryvtt#9052)
 
