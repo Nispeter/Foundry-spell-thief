@@ -556,8 +556,7 @@
 			"page": 1,
 			"foundryImg": "modules/spell-thief/assets/magic-trident.svg",
 			"subclassFeatures": [
-				"Spellblade Strike|Spell Thief|SpTh|Arcane Reaver|SpTh|3",
-				"Arcane Reflex|Spell Thief|SpTh|Arcane Reaver|SpTh|3",
+				"Arcane Reaver|Spell Thief|SpTh|Arcane Reaver|SpTh|3",
 				"Antimagic Strikes|Spell Thief|SpTh|Arcane Reaver|SpTh|6",
 				"Combat Theft|Spell Thief|SpTh|Arcane Reaver|SpTh|10",
 				"Counterspelling Flurry|Spell Thief|SpTh|Arcane Reaver|SpTh|14"
@@ -605,8 +604,7 @@
 			"page": 1,
 			"foundryImg": "modules/spell-thief/assets/intricate-necklace.svg",
 			"subclassFeatures": [
-				"Curse Collector|Spell Thief|SpTh|Hex Broker|SpTh|3",
-				"Hex Weaving|Spell Thief|SpTh|Hex Broker|SpTh|3",
+				"Hex Broker|Spell Thief|SpTh|Hex Broker|SpTh|3",
 				"Invert Fortune|Spell Thief|SpTh|Hex Broker|SpTh|6",
 				"Condition Stacking|Spell Thief|SpTh|Hex Broker|SpTh|10",
 				"Plague Broker|Spell Thief|SpTh|Hex Broker|SpTh|14"
@@ -650,8 +648,7 @@
 			"page": 1,
 			"foundryImg": "modules/spell-thief/assets/time-trap.svg",
 			"subclassFeatures": [
-				"Reflective Theft|Spell Thief|SpTh|Mirror Savant|SpTh|3",
-				"Illusory Decoy|Spell Thief|SpTh|Mirror Savant|SpTh|3",
+				"Mirror Savant|Spell Thief|SpTh|Mirror Savant|SpTh|3",
 				"Spell Echo|Spell Thief|SpTh|Mirror Savant|SpTh|6",
 				"Swap Fate|Spell Thief|SpTh|Mirror Savant|SpTh|10",
 				"Mirror Cascade|Spell Thief|SpTh|Mirror Savant|SpTh|14"
@@ -1214,6 +1211,28 @@
 	],
 	"subclassFeature": [
 		{
+			"name": "Arcane Reaver",
+			"source": "SpTh",
+			"page": 1,
+			"className": "Spell Thief",
+			"classSource": "SpTh",
+			"subclassShortName": "Arcane Reaver",
+			"subclassSource": "SpTh",
+			"level": 3,
+			"entries": [
+				"{@i A frontline anti-mage who punishes spellcasters with blade and stolen sorcery.}",
+				{
+					"type": "refSubclassFeature",
+					"subclassFeature": "Spellblade Strike|Spell Thief|SpTh|Arcane Reaver|SpTh|3"
+				},
+				{
+					"type": "refSubclassFeature",
+					"subclassFeature": "Arcane Reflex|Spell Thief|SpTh|Arcane Reaver|SpTh|3"
+				}
+			],
+			"foundryImg": "modules/spell-thief/assets/magic-trident.svg"
+		},
+		{
 			"name": "Spellblade Strike",
 			"source": "SpTh",
 			"page": 1,
@@ -1222,6 +1241,7 @@
 			"subclassShortName": "Arcane Reaver",
 			"subclassSource": "SpTh",
 			"level": 3,
+			"header": 1,
 			"entries": [
 				"When you successfully steal a spell, you can immediately make one melee weapon attack as part of the same Reaction. This attack deals an additional {@damage 1d6} force damage.",
 				"This bonus damage increases to {@damage 2d6} at 10th level and {@damage 3d6} at 14th level."
@@ -1237,6 +1257,7 @@
 			"subclassShortName": "Arcane Reaver",
 			"subclassSource": "SpTh",
 			"level": 3,
+			"header": 1,
 			"entries": [
 				"You gain one additional Reaction per round that can only be used for Arcane Pickpocket or Redirect Magic. Additionally, when an attacker you can see hits you with an attack, you can use your Reaction to phase through the Weave, {@i halving} the attack's damage against you."
 			],
@@ -1339,6 +1360,28 @@
 			"foundryImg": "modules/spell-thief/assets/multiple-targets.svg"
 		},
 		{
+			"name": "Hex Broker",
+			"source": "SpTh",
+			"page": 1,
+			"className": "Spell Thief",
+			"classSource": "SpTh",
+			"subclassShortName": "Hex Broker",
+			"subclassSource": "SpTh",
+			"level": 3,
+			"entries": [
+				"{@i A master manipulator of curses, hexes, and debilitating conditions.}",
+				{
+					"type": "refSubclassFeature",
+					"subclassFeature": "Curse Collector|Spell Thief|SpTh|Hex Broker|SpTh|3"
+				},
+				{
+					"type": "refSubclassFeature",
+					"subclassFeature": "Hex Weaving|Spell Thief|SpTh|Hex Broker|SpTh|3"
+				}
+			],
+			"foundryImg": "modules/spell-thief/assets/intricate-necklace.svg"
+		},
+		{
 			"name": "Curse Collector",
 			"source": "SpTh",
 			"page": 1,
@@ -1347,6 +1390,7 @@
 			"subclassShortName": "Hex Broker",
 			"subclassSource": "SpTh",
 			"level": 3,
+			"header": 1,
 			"entries": [
 				"You gain the {@optfeature Status Transposition|SpTh} option from the Focus Specialization feature. When you reach 7th level, you do not choose a Focus Specialization; instead you automatically gain the other option, {@optfeature Arcane Absorption|SpTh}.",
 				"When you steal a debuff or harmful magical condition, you gain temporary hit points equal to {@dice 1d6} + your Intelligence modifier.",
@@ -1375,6 +1419,7 @@
 			"subclassShortName": "Hex Broker",
 			"subclassSource": "SpTh",
 			"level": 3,
+			"header": 1,
 			"entries": [
 				"When you use Status Transposition to transfer a harmful condition, you can spend an additional Larceny Die to transfer it to two creatures instead of one. Both targets make saving throws as normal."
 			],
@@ -1490,11 +1535,11 @@
 				"activities": {
 					"larcenyspend0001": {
 						"_id": "larcenyspend0001",
-						"type": "utility",
+						"type": "save",
 						"name": "Spread Contagion",
 						"sort": 0,
 						"activation": {
-							"type": "special",
+							"type": "action",
 							"value": null,
 							"condition": "",
 							"override": false
@@ -1516,25 +1561,78 @@
 								"max": ""
 							},
 							"spellSlot": true
-						}
-					}
-				},
-				"target": {
-					"affects": {
-						"choice": false,
-						"count": "",
-						"type": "creature",
-						"special": ""
-					},
-					"template": {
-						"units": "ft",
-						"type": "sphere",
-						"size": "20",
-						"contiguous": false,
-						"count": ""
+						},
+						"duration": {
+							"value": "1",
+							"units": "minute",
+							"special": "",
+							"concentration": false,
+							"override": false
+						},
+						"range": {
+							"value": "60",
+							"units": "ft",
+							"special": "",
+							"override": false
+						},
+						"target": {
+							"template": {
+								"count": "",
+								"contiguous": false,
+								"type": "sphere",
+								"size": "20",
+								"width": "",
+								"height": "",
+								"units": "ft"
+							},
+							"affects": {
+								"count": "",
+								"type": "creature",
+								"choice": true,
+								"special": ""
+							},
+							"prompt": true,
+							"override": false
+						},
+						"damage": {
+							"onSave": "none",
+							"parts": []
+						},
+						"save": {
+							"ability": [
+								"int"
+							],
+							"dc": {
+								"calculation": "spellcasting",
+								"formula": ""
+							}
+						},
+						"effects": []
 					}
 				}
 			}
+		},
+		{
+			"name": "Mirror Savant",
+			"source": "SpTh",
+			"page": 1,
+			"className": "Spell Thief",
+			"classSource": "SpTh",
+			"subclassShortName": "Mirror Savant",
+			"subclassSource": "SpTh",
+			"level": 3,
+			"entries": [
+				"{@i A trickster who reflects, duplicates, and misdirects magical energy.}",
+				{
+					"type": "refSubclassFeature",
+					"subclassFeature": "Reflective Theft|Spell Thief|SpTh|Mirror Savant|SpTh|3"
+				},
+				{
+					"type": "refSubclassFeature",
+					"subclassFeature": "Illusory Decoy|Spell Thief|SpTh|Mirror Savant|SpTh|3"
+				}
+			],
+			"foundryImg": "modules/spell-thief/assets/time-trap.svg"
 		},
 		{
 			"name": "Reflective Theft",
@@ -1545,6 +1643,7 @@
 			"subclassShortName": "Mirror Savant",
 			"subclassSource": "SpTh",
 			"level": 3,
+			"header": 1,
 			"entries": [
 				"When you successfully steal a targeted spell (one that targets specific creatures), you can immediately redirect it to a different valid target within the spell's range.",
 				"The new target must make the original saving throw or be subjected to the original spell attack roll, using your spell save DC or spell attack modifier."
@@ -1560,6 +1659,7 @@
 			"subclassShortName": "Mirror Savant",
 			"subclassSource": "SpTh",
 			"level": 3,
+			"header": 1,
 			"entries": [
 				"When you steal a spell, you leave behind a magical duplicate of yourself, similar to {@spell mirror image}, that lasts until the start of your next turn.",
 				{
